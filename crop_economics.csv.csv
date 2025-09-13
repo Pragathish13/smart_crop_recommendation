@@ -1,0 +1,8 @@
+Crop,Season,Cost_per_acre,Market_price_per_kg,Yield_per_acre_kg
+Rice,Kharif,25000,22,2500
+Wheat,Rabi,20000,24,2200
+Maize,Kharif,18000,20,2300
+Cotton,Kharif,30000,60,1800
+Sugarcane,Annual,50000,3,40000
+Barley,Rabi,17000,21,2100
+Millet,Kharif,16000,18,2000
